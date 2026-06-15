@@ -45,36 +45,27 @@ The system includes full CRUD operations with validation and a menu-driven inter
 ##  Project Structure
 
 library-management-system/
-│
-├── main.py
-├── models/
-│   ├── book.py
-│   ├── member.py
-│   ├── transaction.py
-│
-├── services/
-│   ├── library_system.py
-│
-├── utils/
-│   ├── validators.py
-│   ├── category_manager.py
-│
-├── data/
-│   ├── books.json
-│   ├── categories.json
-│   ├── members.json
-│   ├── transactions.json
-│
-├── exports/
-│   ├── books.csv
-│   ├── members.csv
-│   ├── transactions.csv
-│
-└── images/
-    ├── screenshots
-
+  - main.py
+  - models/
+    - book.py
+    - member.py
+    - transaction.py
+  - services/
+    - library_system.py
+  - utils/
+    - validators.py
+    - category_manager.py
+  - data/
+    - books.json
+    - categories.json
+    - members.json
+    - transactions.json
+  - exports/
+    - books.csv
+    - members.csv
+    - transactions.csv
+  - images/
 ---
-
 ##  How to Run
 
 # Step 1: Clone repo
@@ -113,7 +104,7 @@ python main.py
 ![add_book](images/book/add_book.png)
 
 ### View Book 
-![show_book](images/book/show_book_1.png)
+![show_book](images/book/show_books_1.png)
 
 ### Search Book 
 ![search_book](images/book/search_by_id.png)
@@ -143,10 +134,10 @@ python main.py
 ![search_member](images/member/search_by_name.png)
 
 ### Show Members
-![show_member](images/member/show_member_1.png)
+![show_member](images/member/show_members_1.png)
 
 ### Update Phone
-![update_phone](images/member/update_phone)
+![update_phone](images/member/update_phone.png)
 
 # issue book
 
@@ -178,6 +169,15 @@ python main.py
 - Database integration
 - Web version (Flask)
 - QR book system
+
+---
+##  System Flow
+
+1. Add Book
+2. Add Member
+3. Issue Book
+4. Return Book
+5. View Transactions
 
 ---
 
