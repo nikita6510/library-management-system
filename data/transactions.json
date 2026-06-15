@@ -1,0 +1,46 @@
+[
+    {
+        "transaction_id": "T1001",
+        "book_id": "B1005",
+        "book_title": "1984",
+        "member_id": "M1001",
+        "member_name": "Nikita",
+        "transaction_type": "issue",
+        "issue_date": "2026-06-15",
+        "return_date": null,
+        "fine": 0
+    },
+    {
+        "transaction_id": "T1002",
+        "book_id": "B1007",
+        "book_title": "An Era of Darkness",
+        "member_id": "M1005",
+        "member_name": "Ramesh",
+        "transaction_type": "issue",
+        "issue_date": "2026-06-15",
+        "return_date": null,
+        "fine": 0
+    },
+    {
+        "transaction_id": "T1003",
+        "book_id": "B1002",
+        "book_title": "The Discovery of India",
+        "member_id": "M1002",
+        "member_name": "Aditya",
+        "transaction_type": "issue",
+        "issue_date": "2026-06-15",
+        "return_date": "2026-06-15",
+        "fine": 0
+    },
+    {
+        "transaction_id": "T1004",
+        "book_id": "B1006",
+        "book_title": "Clean Code",
+        "member_id": "M1003",
+        "member_name": "Bhumir",
+        "transaction_type": "issue",
+        "issue_date": "2026-06-15",
+        "return_date": null,
+        "fine": 0
+    }
+]

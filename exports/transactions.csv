@@ -1,0 +1,5 @@
+Transaction Id,Book Id,Book Title,Member Id,Member Name,Transaction Type,Issue Date,Return Date,Fine
+T1001,B1005,1984,M1001,Nikita,issue,2026-06-15,,0
+T1002,B1007,An Era of Darkness,M1005,Ramesh,issue,2026-06-15,,0
+T1003,B1002,The Discovery of India,M1002,Aditya,issue,2026-06-15,2026-06-15,0
+T1004,B1006,Clean Code,M1003,Bhumir,issue,2026-06-15,,0

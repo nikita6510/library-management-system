@@ -1,0 +1,56 @@
+[
+    {
+        "book_id": "B1001",
+        "title": "Gitanjali",
+        "author": "Rabindranath Tagore",
+        "category": "Spiritual Poetry",
+        "total_copies": 10,
+        "available_copies": 10,
+        "date_added": "2026-06-15"
+    },
+    {
+        "book_id": "B1002",
+        "title": "The Discovery of India",
+        "author": "Jawaharlal Nehru",
+        "category": "History",
+        "total_copies": 5,
+        "available_copies": 5,
+        "date_added": "2026-06-15"
+    },
+    {
+        "book_id": "B1003",
+        "title": "The White Tiger",
+        "author": "Aravind Adiga",
+        "category": "Fiction",
+        "total_copies": 8,
+        "available_copies": 8,
+        "date_added": "2026-06-15"
+    },
+    {
+        "book_id": "B1005",
+        "title": "1984",
+        "author": "George Orwell",
+        "category": "Novel",
+        "total_copies": 8,
+        "available_copies": 7,
+        "date_added": "2026-06-15"
+    },
+    {
+        "book_id": "B1006",
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "category": "Programming",
+        "total_copies": 20,
+        "available_copies": 19,
+        "date_added": "2026-06-15"
+    },
+    {
+        "book_id": "B1007",
+        "title": "An Era of Darkness",
+        "author": "Shashi Tharoor",
+        "category": "History",
+        "total_copies": 5,
+        "available_copies": 4,
+        "date_added": "2026-06-15"
+    }
+]

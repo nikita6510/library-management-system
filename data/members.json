@@ -1,0 +1,38 @@
+[
+    {
+        "member_id": "M1001",
+        "name": "Nikita",
+        "phone": "7043796510",
+        "join_date": "2026-06-15"
+    },
+    {
+        "member_id": "M1002",
+        "name": "Aditya",
+        "phone": "9574675994",
+        "join_date": "2026-06-15"
+    },
+    {
+        "member_id": "M1003",
+        "name": "Bhumir",
+        "phone": "7495491018",
+        "join_date": "2026-06-15"
+    },
+    {
+        "member_id": "M1004",
+        "name": "Rita",
+        "phone": "9827566540",
+        "join_date": "2026-06-15"
+    },
+    {
+        "member_id": "M1005",
+        "name": "Ramesh",
+        "phone": "9043678910",
+        "join_date": "2026-06-15"
+    },
+    {
+        "member_id": "M1007",
+        "name": "Raj",
+        "phone": "9143786710",
+        "join_date": "2026-06-15"
+    }
+]
